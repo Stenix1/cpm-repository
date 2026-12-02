@@ -8,5 +8,5 @@ package calc (
         var name = "calc-CLI"
         var architecture = "x86_64"
         var version = "1.1"
-        var packages = "calc-CLI-x86_64-1.1.tar.gz
+        var packages = "calc-CLI-x86_64-1.1.tar.gz"
 )
