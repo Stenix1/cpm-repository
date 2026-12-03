@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<packages>
+    <calc>
+        <name>calc-CLI</name>
+        <version>1.0</version>
+        <architecture>x86_64</architecture>
+        <packages>calc-CLI-x86_64-1.0.tar.gz</packages>
+    </calc>
+    <calc>
+        <name>calc-CLI</name>
+        <version>1.1</version>
+        <architecture>x86_64</architecture>
+        <packages>calc-CLI-x86_64-1.1.tar.gz</packages>
+    </calc>
+</packages>
